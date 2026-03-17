@@ -15,7 +15,7 @@
     "date-fns": "^4.1.0",
     "file-saver": "^2.0.5",
     "idb-keyval": "^6.2.2",
-    "jspdf": "^3.0.4",
+    "jspdf": "^4.2.1",
     "lucide-react": "^0.556.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
